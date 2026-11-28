@@ -1,0 +1,11 @@
+numpy
+opencv-python
+Pillow
+Click
+face-recognition-models
+setuptools<81
+python-dotenv
+cryptography
+google-genai
+streamlit
+pandas
